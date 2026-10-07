@@ -273,4 +273,3 @@ The client application will start at: `http://localhost:5173`
 
 **Sishan**  
 B.Tech — Computer Science & Engineering (Artificial Intelligence)  
-*Full-Stack & Backend Development Portfolio*
